@@ -5,6 +5,25 @@
     "dotenv": "^17.2.3",
     "ejs": "^3.1.10",
     "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
     "mongodb": "^6.20.0"
-  }
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4"
+  },
+  "name": "super-hero-project-final",
+  "version": "1.0.0",
+  "description": "",
+  "main": "auth.js",
+  "scripts": {
+    "start": "node server-ui.js",
+    "dev": "browser-sync start --proxy http://localhost:4000 --port 4001 --files 'views/**/*.ejs' 'public/**/*' 'data/**/*' 'config/**/*' 'server*.js' --no-notify --reload-delay 100"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@gh-wmr:WestMecRyan/superhero-project-teacher-final.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }
